@@ -1,0 +1,7 @@
+.terraform/
+*.tfstate
+*.tfstate*
+*.lock.*
+.terraform.lock.hcl
+.terraform.tfstate.lock.info
+crash.log
